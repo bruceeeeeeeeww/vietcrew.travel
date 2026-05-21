@@ -1,0 +1,6 @@
+{
+  "name": "Go Vietnam｜越南小隊",
+  "description": "暖色系越南手帳與西貢熱帶風情旅遊規劃 PWA，支援行程時間軸、登機證與飯店分攤、自訂匯率即時記帳計算機、中越常規口語翻譯朗讀及團友管理功能。",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
